@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ridwan Oseni's cybersecurity project portfolio. Explore a segmented home lab, security monitoring and incident response case studies.">
+  <meta name="theme-color" content="#0a111a">
+  <title>Ridwan Oseni — Cybersecurity Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap nav-shell">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">R<span>.</span></span><span>Ridwan Oseni</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a><a href="#about">About</a><a href="#learning">Learning</a>
+      </nav>
+      <a class="header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <div class="mono eyebrow"><span class="status-dot" aria-hidden="true"></span> Cybersecurity portfolio</div>
+          <h1 id="hero-title">Ridwan <span>Oseni</span></h1>
+          <p class="hero-headline">Security operations &amp; detection.</p>
+          <p class="hero-description">I build and investigate in a segmented cybersecurity lab. Explore how I collect telemetry, trace Windows events and test incident response workflows.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="https://github.com/codemoe440">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="https://www.linkedin.com/in/ridwan-oseni-b6a49324b">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="lab-panel">
+          <div class="panel-head"><span class="mono"><span class="panel-light" aria-hidden="true"></span> LAB TOPOLOGY</span><span class="mono panel-label">SIMPLIFIED VIEW</span></div>
+          <div class="topology" aria-label="Lab overview showing pfSense, Windows endpoints, Security Onion and Splunk">
+            <div class="topo-grid" aria-hidden="true"></div>
+            <div class="circuit" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <div class="topo-node node-ad"><span class="node-icon" aria-hidden="true">⊞</span><span><b>Windows domain</b><small>Identity &amp; endpoints</small></span></div>
+            <div class="topo-node node-onion"><span class="node-icon" aria-hidden="true">◎</span><span><b>Security Onion</b><small>Network monitoring</small></span></div>
+            <div class="topo-node node-gateway"><span class="node-icon" aria-hidden="true">◇</span><span><b>pfSense</b><small>Segmented lab</small></span></div>
+            <div class="topo-node node-splunk"><span class="node-icon" aria-hidden="true">▥</span><span><b>Splunk</b><small>Centralised logging</small></span></div>
+          </div>
+          <figcaption class="panel-foot"><span class="mono">HOME LAB / ARCHITECTURE</span><a href="#case-homelab" class="case-link">View topology <span aria-hidden="true">↗</span></a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-heading projects-heading">
+          <div>
+            <p class="mono eyebrow">Project archive</p>
+            <h2 id="projects-title">Case studies</h2>
+            <p>Build notes, investigation findings and evidence from my lab.</p>
+          </div>
+          <div class="filters" aria-label="Filter projects" role="group" hidden>
+            <button type="button" aria-pressed="true" data-filter="all">All</button>
+            <button type="button" aria-pressed="false" data-filter="detection">Detection</button>
+            <button type="button" aria-pressed="false" data-filter="infrastructure">Infrastructure</button>
+            <button type="button" aria-pressed="false" data-filter="response">Response</button>
+          </div>
+        </div>
+        <p id="filter-status" class="sr-only" role="status"></p>
+        <div class="project-grid">
+        <article class="project-card" data-category="detection">
+          <div class="card-top"><span class="project-icon" aria-hidden="true">▥</span><span class="mono card-category">Detection</span></div>
+          <h3><a href="#case-splunk" class="case-link">Splunk security monitoring</a></h3>
+          <p>From a Windows event on a domain controller to searchable telemetry in Splunk.</p>
+          <ul class="tags" aria-label="Tools"><li>Splunk</li><li>Sysmon</li><li>Windows Event Logs</li></ul>
+          <span class="card-action" aria-hidden="true">View case study <span>↗</span></span>
+        </article>
+        <article class="project-card" data-category="infrastructure">
+          <div class="card-top"><span class="project-icon" aria-hidden="true">◇</span><span class="mono card-category">Infrastructure</span></div>
+          <h3><a href="#case-homelab" class="case-link">Segmented enterprise home lab</a></h3>
+          <p>A small enterprise environment built to practise monitoring, troubleshooting and response.</p>
+          <ul class="tags" aria-label="Tools"><li>VMware</li><li>pfSense</li><li>Windows Server</li><li>Linux</li></ul>
+          <span class="card-action" aria-hidden="true">View case study <span>↗</span></span>
+        </article>
+        <article class="project-card" data-category="detection">
+          <div class="card-top"><span class="project-icon" aria-hidden="true">›_</span><span class="mono card-category">Detection</span></div>
+          <h3><a href="#case-powershell" class="case-link">PowerShell event investigation</a></h3>
+          <p>Tracing lab-generated PowerShell activity through Windows event logs.</p>
+          <ul class="tags" aria-label="Tools"><li>PowerShell</li><li>Event Viewer</li><li>Script Block Logging</li></ul>
+          <span class="card-action" aria-hidden="true">View case study <span>↗</span></span>
+        </article>
+        <article class="project-card" data-category="infrastructure">
+          <div class="card-top"><span class="project-icon" aria-hidden="true">◎</span><span class="mono card-category">Infrastructure</span></div>
+          <h3><a href="#case-security-onion" class="case-link">Network visibility with Security Onion</a></h3>
+          <p>A standalone monitoring sensor with separate management and traffic capture interfaces.</p>
+          <ul class="tags" aria-label="Tools"><li>Security Onion</li><li>VMware</li><li>Ubuntu</li></ul>
+          <span class="card-action" aria-hidden="true">View case study <span>↗</span></span>
+        </article>
+        <article class="project-card" data-category="infrastructure">
+          <div class="card-top"><span class="project-icon" aria-hidden="true">⊞</span><span class="mono card-category">Infrastructure</span></div>
+          <h3><a href="#case-active-directory" class="case-link">Active Directory and Windows endpoints</a></h3>
+          <p>A Windows domain with two clients to practise identity, policy and DNS troubleshooting.</p>
+          <ul class="tags" aria-label="Tools"><li>Windows Server 2019</li><li>Active Directory</li><li>DNS</li><li>Windows 10</li></ul>
+          <span class="card-action" aria-hidden="true">View case study <span>↗</span></span>
+        </article>
+        <article class="project-card" data-category="detection">
+          <div class="card-top"><span class="project-icon" aria-hidden="true">⊡</span><span class="mono card-category">Detection</span></div>
+          <h3><a href="#case-windows-auth" class="case-link">Windows failed logon analysis</a></h3>
+          <p>Following a controlled failed sign-in from the endpoint to Windows Security event 4625.</p>
+          <ul class="tags" aria-label="Tools"><li>Windows Security Logs</li><li>Event Viewer</li></ul>
+          <span class="card-action" aria-hidden="true">View case study <span>↗</span></span>
+        </article>
+        <article class="project-card" data-category="response">
+          <div class="card-top"><span class="project-icon" aria-hidden="true">↯</span><span class="mono card-category">Response</span></div>
+          <h3><a href="#case-sentinel" class="case-link">Sentinel incident enrichment</a></h3>
+          <p>A Logic Apps playbook that uses IP risk context to update incident severity.</p>
+          <ul class="tags" aria-label="Tools"><li>Microsoft Sentinel</li><li>Azure Logic Apps</li><li>Azure RBAC</li></ul>
+          <span class="card-action" aria-hidden="true">View case study <span>↗</span></span>
+        </article>
+        <article class="project-card" data-category="infrastructure">
+          <div class="card-top"><span class="project-icon" aria-hidden="true">⌕</span><span class="mono card-category">Infrastructure</span></div>
+          <h3><a href="#case-nessus" class="case-link">Vulnerability assessment with Nessus</a></h3>
+          <p>Reviewing lab findings and applying remediation to an SMB finding on a Windows host.</p>
+          <ul class="tags" aria-label="Tools"><li>Nessus</li><li>CVSS</li><li>Windows</li><li>SMB</li></ul>
+          <span class="card-action" aria-hidden="true">View case study <span>↗</span></span>
+        </article>
+        <article class="project-card" data-category="infrastructure">
+          <div class="card-top"><span class="project-icon" aria-hidden="true">⑂</span><span class="mono card-category">Infrastructure</span></div>
+          <h3><a href="#case-packet-tracer" class="case-link">Network build and hardening</a></h3>
+          <p>A Packet Tracer network with IPv4 addressing, DHCP and secured device access.</p>
+          <ul class="tags" aria-label="Tools"><li>Cisco Packet Tracer</li><li>IPv4</li><li>DHCP</li><li>Cisco IOS</li></ul>
+          <span class="card-action" aria-hidden="true">View case study <span>↗</span></span>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap case-library">
+      <article class="case-file" id="case-splunk" aria-labelledby="title-splunk">
+        <div class="case-head">
+          <span class="mono eyebrow">Detection / Case study</span>
+          <h2 id="title-splunk">Splunk security monitoring</h2>
+          <p class="case-intro">From a Windows event on a domain controller to searchable telemetry in Splunk.</p>
+          <ul class="tags" aria-label="Tools"><li>Splunk</li><li>Sysmon</li><li>Windows Event Logs</li></ul>
+        </div>
+        <figure class="exhibit"><span class="mono">Log collection path</span><strong>Windows Event Logs → Universal Forwarder → Splunk index</strong><figcaption>The linked setup notes and screenshot document that Windows events arrived in Splunk.</figcaption></figure>
+        <div class="case-grid">
+          <section><h3>Why I built it</h3><p>I wanted to see how the logs an analyst searches actually get from a monitored machine into a SIEM.</p></section>
+          <section><h3>Objective</h3><p>Collect Windows authentication and process telemetry centrally, confirm ingestion, and use it to investigate simulated activity.</p></section>
+          <section class="wide"><h3>What I did</h3><ul><li>Set up Splunk Enterprise on an Ubuntu server and installed Universal Forwarder on the Windows domain controller.</li><li>Configured a receiving port and a dedicated Windows event index, then checked that the domain controller and its logs appeared in Splunk.</li><li>Integrated Sysmon and built dashboards covering authentication, process execution and network activity.</li></ul></section>
+          <section><h3>Skills developed</h3><p>Log onboarding, indexing, telemetry validation, dashboard design and basic alert triage.</p></section>
+          <section><h3>Outcome</h3><p>I confirmed the domain controller was forwarding events and used dashboards to investigate simulated failed logins and suspicious PowerShell activity.</p></section>
+          <section class="wide"><h3>Real-world relevance</h3><p>When a SOC cannot find an event, it needs to know whether to check the search, the collection pipeline or the endpoint. This project let me work through that chain.</p></section>
+        </div>
+        <section class="evidence"><h3>Evidence</h3><div class="evidence-links"><a href="https://github.com/codemoe440/cybersec-portfolio">GitHub repository <span aria-hidden="true">↗</span></a><a href="https://github.com/user-attachments/assets/9d7f7824-2318-478a-8cc8-19b491e40dd9">Windows events in Splunk <span aria-hidden="true">↗</span></a><span class="pending">Full write-up <small>Write-up link pending</small></span><a href="https://github.com/codemoe440/cybersec-portfolio/tree/main/Home-Cybersecurity-Lab/splunk-setup/universalforwarder-setup">Technical documentation <span aria-hidden="true">↗</span></a><span class="pending">Demo <small>Demo link pending</small></span></div></section>
+        <a class="fallback-back" href="#projects">Back to projects ↑</a>
+      </article>
+      <article class="case-file" id="case-homelab" aria-labelledby="title-homelab">
+        <div class="case-head">
+          <span class="mono eyebrow">Infrastructure / Case study</span>
+          <h2 id="title-homelab">Segmented enterprise home lab</h2>
+          <p class="case-intro">A small enterprise environment built to practise monitoring, troubleshooting and response.</p>
+          <ul class="tags" aria-label="Tools"><li>VMware</li><li>pfSense</li><li>Windows Server</li><li>Linux</li></ul>
+        </div>
+        <figure class="exhibit"><span class="mono">Lab architecture</span><strong>pfSense → internal segments → domain, endpoints and monitoring</strong><figcaption>The full topology is available in the original diagram.</figcaption></figure>
+        <div class="case-grid">
+          <section><h3>Why I built it</h3><p>I wanted a repeatable environment where I could follow a security event across a network, an identity system and an endpoint.</p></section>
+          <section><h3>Objective</h3><p>Build a segmented, virtualised enterprise-style lab with a routing and firewall layer, monitoring and realistic endpoints.</p></section>
+          <section class="wide"><h3>What I did</h3><ul><li>Designed the topology around pfSense with five internal network segments and configured firewall rules and virtual adapters.</li><li>Set up Windows Server 2019 and Windows clients alongside lab VMs for Security Onion, Ubuntu and Kali Linux.</li><li>Provisioned an Ubuntu analyst workstation for the monitoring console and checked connectivity between lab roles.</li></ul></section>
+          <section><h3>Skills developed</h3><p>Virtual networking, interface assignment, segmentation, firewall configuration and connectivity troubleshooting.</p></section>
+          <section><h3>Outcome</h3><p>The topology gave me a shared environment for the Windows investigations, centralised logging and sensor deployment documented here.</p></section>
+          <section class="wide"><h3>Real-world relevance</h3><p>Segmented environments let teams limit traffic between roles, assign monitoring coverage and reason about where an event originated.</p></section>
+        </div>
+        <section class="evidence"><h3>Evidence</h3><div class="evidence-links"><a href="https://github.com/codemoe440/cybersec-portfolio">GitHub repository <span aria-hidden="true">↗</span></a><a href="https://github.com/user-attachments/assets/b8bb0e47-22f9-496d-b59f-7fe83d3b3a21">Original network topology <span aria-hidden="true">↗</span></a><span class="pending">Full write-up <small>Write-up link pending</small></span><a href="https://github.com/codemoe440/cybersec-portfolio/tree/main/Home-Cybersecurity-Lab/">Technical documentation <span aria-hidden="true">↗</span></a><span class="pending">Demo <small>Demo link pending</small></span></div></section>
+        <a class="fallback-back" href="#projects">Back to projects ↑</a>
+      </article>
+      <article class="case-file" id="case-powershell" aria-labelledby="title-powershell">
+        <div class="case-head">
+          <span class="mono eyebrow">Detection / Case study</span>
+          <h2 id="title-powershell">PowerShell event investigation</h2>
+          <p class="case-intro">Tracing lab-generated PowerShell activity through Windows event logs.</p>
+          <ul class="tags" aria-label="Tools"><li>PowerShell</li><li>Event Viewer</li><li>Script Block Logging</li></ul>
+        </div>
+        <figure class="exhibit"><span class="mono">Event to review</span><strong>4104 · PowerShell script block</strong><figcaption>Look at the recorded script text and timestamp, then relate them to activity on the endpoint.</figcaption></figure>
+        <div class="case-grid">
+          <section><h3>Why I built it</h3><p>PowerShell is a normal administration tool, so I wanted to understand what evidence helps distinguish routine use from activity that needs investigation.</p></section>
+          <section><h3>Objective</h3><p>Generate controlled PowerShell activity and locate records showing what ran.</p></section>
+          <section class="wide"><h3>What I did</h3><ul><li>Enabled the relevant PowerShell logging and generated controlled activity on a lab Windows system.</li><li>Searched the PowerShell Operational log for script block events and checked the recorded script content and timestamps.</li><li>Compared the investigation value of script block logging and module logging across two exercises.</li></ul></section>
+          <section><h3>Skills developed</h3><p>Configuring endpoint telemetry, interpreting Windows PowerShell logs and connecting observations to a timeline.</p></section>
+          <section><h3>Outcome</h3><p>I located matching PowerShell records in Event Viewer and documented the evidence with screenshots.</p></section>
+          <section class="wide"><h3>Real-world relevance</h3><p>Script content and surrounding context help an analyst investigate suspicious execution without relying on the process name alone.</p></section>
+        </div>
+        <section class="evidence"><h3>Evidence</h3><div class="evidence-links"><a href="https://github.com/codemoe440/cybersec-portfolio">GitHub repository <span aria-hidden="true">↗</span></a><a href="https://github.com/user-attachments/assets/535fbb2e-16a6-49be-acbc-34e0d066ac37">PowerShell Event Viewer capture <span aria-hidden="true">↗</span></a><a href="https://github.com/codemoe440/cybersec-portfolio/tree/main/Homelab-Log-analysis/powershell-log-analysis">Full write-up <span aria-hidden="true">↗</span></a><a href="https://github.com/codemoe440/cybersec-portfolio/tree/main/Homelab-Log-analysis/powershell-log-analysis2">Technical documentation <span aria-hidden="true">↗</span></a><span class="pending">Demo <small>Demo link pending</small></span></div></section>
+        <a class="fallback-back" href="#projects">Back to projects ↑</a>
+      </article>
+      <article class="case-file" id="case-security-onion" aria-labelledby="title-security-onion">
+        <div class="case-head">
+          <span class="mono eyebrow">Infrastructure / Case study</span>
+          <h2 id="title-security-onion">Network visibility with Security Onion</h2>
+          <p class="case-intro">A standalone monitoring sensor with separate management and traffic capture interfaces.</p>
+          <ul class="tags" aria-label="Tools"><li>Security Onion</li><li>VMware</li><li>Ubuntu</li></ul>
+        </div>
+        
+        <div class="case-grid">
+          <section><h3>Why I built it</h3><p>I wanted to understand what a SOC can observe on the network and how sensor placement affects that visibility.</p></section>
+          <section><h3>Objective</h3><p>Deploy a sensor in the lab and give the analyst workstation access to its monitoring interface.</p></section>
+          <section class="wide"><h3>What I did</h3><ul><li>Provisioned the standalone Security Onion VM with separate virtual interfaces for management and monitoring.</li><li>Configured the sensor capture and management interfaces and connected the Ubuntu workstation to the console.</li><li>Documented the sensor deployment and where it sits in the wider lab.</li></ul></section>
+          <section><h3>Skills developed</h3><p>Network sensor deployment, interface binding, management access and troubleshooting.</p></section>
+          <section><h3>Outcome</h3><p>The deployed sensor provided a network monitoring layer for the segmented home lab.</p></section>
+          <section class="wide"><h3>Real-world relevance</h3><p>When network monitoring is missing an event, checking which traffic the sensor can see is often as important as reviewing its detections.</p></section>
+        </div>
+        <section class="evidence"><h3>Evidence</h3><div class="evidence-links"><a href="https://github.com/codemoe440/cybersec-portfolio">GitHub repository <span aria-hidden="true">↗</span></a><a href="https://github.com/user-attachments/assets/e5ea11e8-642d-4ee1-9399-f5273530f432">Security Onion deployment capture <span aria-hidden="true">↗</span></a><span class="pending">Full write-up <small>Write-up link pending</small></span><a href="https://github.com/codemoe440/cybersec-portfolio/tree/main/Home-Cybersecurity-Lab/securityonion-setup">Technical documentation <span aria-hidden="true">↗</span></a><span class="pending">Demo <small>Demo link pending</small></span></div></section>
+        <a class="fallback-back" href="#projects">Back to projects ↑</a>
+      </article>
+      <article class="case-file" id="case-active-directory" aria-labelledby="title-active-directory">
+        <div class="case-head">
+          <span class="mono eyebrow">Infrastructure / Case study</span>
+          <h2 id="title-active-directory">Active Directory and Windows endpoints</h2>
+          <p class="case-intro">A Windows domain with two clients to practise identity, policy and DNS troubleshooting.</p>
+          <ul class="tags" aria-label="Tools"><li>Windows Server 2019</li><li>Active Directory</li><li>DNS</li><li>Windows 10</li></ul>
+        </div>
+        
+        <div class="case-grid">
+          <section><h3>Why I built it</h3><p>I wanted to work with identity and endpoint dependencies in an environment where login events and configuration changes have context.</p></section>
+          <section><h3>Objective</h3><p>Stand up a domain controller and join two Windows clients to it.</p></section>
+          <section class="wide"><h3>What I did</h3><ul><li>Installed Active Directory Domain Services and set up the domain controller and directory structure.</li><li>Provisioned two Windows 10 virtual machines and configured them to use the domain DNS service.</li><li>Used DNS resolution and Active Directory service records to troubleshoot a domain-join issue.</li></ul></section>
+          <section><h3>Skills developed</h3><p>Windows Server, Active Directory, endpoint configuration, Group Policy and DNS troubleshooting.</p></section>
+          <section><h3>Outcome</h3><p>I established a domain environment that I could use for authentication logging, policy exercises and Splunk forwarding.</p></section>
+          <section class="wide"><h3>Real-world relevance</h3><p>Directory services underpin many SOC investigations. Knowing how clients find a domain controller helps separate identity problems from network and DNS issues.</p></section>
+        </div>
+        <section class="evidence"><h3>Evidence</h3><div class="evidence-links"><a href="https://github.com/codemoe440/cybersec-portfolio">GitHub repository <span aria-hidden="true">↗</span></a><a href="https://github.com/user-attachments/assets/ebb862dd-4a4a-4810-a1e8-ec422b1665f4">Windows client domain-join evidence <span aria-hidden="true">↗</span></a><a href="https://github.com/codemoe440/cybersec-portfolio/tree/main/Home-Cybersecurity-Lab/Windows10-setup">Full write-up <span aria-hidden="true">↗</span></a><a href="https://github.com/codemoe440/cybersec-portfolio/tree/main/Home-Cybersecurity-Lab/windows-server-setup">Technical documentation <span aria-hidden="true">↗</span></a><span class="pending">Demo <small>Demo link pending</small></span></div></section>
+        <a class="fallback-back" href="#projects">Back to projects ↑</a>
+      </article>
+      <article class="case-file" id="case-windows-auth" aria-labelledby="title-windows-auth">
+        <div class="case-head">
+          <span class="mono eyebrow">Detection / Case study</span>
+          <h2 id="title-windows-auth">Windows failed logon analysis</h2>
+          <p class="case-intro">Following a controlled failed sign-in from the endpoint to Windows Security event 4625.</p>
+          <ul class="tags" aria-label="Tools"><li>Windows Security Logs</li><li>Event Viewer</li></ul>
+        </div>
+        <figure class="exhibit"><span class="mono">Event to review</span><strong>4625 · Failed logon</strong><figcaption>Check when the event occurred, which account was involved and how the logon was attempted.</figcaption></figure>
+        <div class="case-grid">
+          <section><h3>Why I built it</h3><p>I wanted to know how a failed logon appears in telemetry before trying to make sense of repeated failures in a SIEM.</p></section>
+          <section><h3>Objective</h3><p>Generate a failed sign-in on a lab system and find the corresponding Windows Security event.</p></section>
+          <section class="wide"><h3>What I did</h3><ul><li>Generated a failed sign-in in the Windows lab.</li><li>Filtered the Security log for event 4625 and reviewed the matching event.</li><li>Compared failed sign-ins with related events for successful logons and account lockouts.</li></ul></section>
+          <section><h3>Skills developed</h3><p>Windows audit event interpretation, authentication triage and evidence capture.</p></section>
+          <section><h3>Outcome</h3><p>I located the failed-logon record and documented it in Event Viewer.</p></section>
+          <section class="wide"><h3>Real-world relevance</h3><p>A single failure could be a mistyped password. Repeated failures across users, systems or time windows provide context for deciding whether to investigate further.</p></section>
+        </div>
+        <section class="evidence"><h3>Evidence</h3><div class="evidence-links"><a href="https://github.com/codemoe440/cybersec-portfolio">GitHub repository <span aria-hidden="true">↗</span></a><a href="https://github.com/user-attachments/assets/d792bef1-0c67-4b78-a967-7775d71d81af">Event 4625 capture <span aria-hidden="true">↗</span></a><a href="https://github.com/codemoe440/cybersec-portfolio/tree/main/Homelab-Log-analysis/windows-security-logs">Full write-up <span aria-hidden="true">↗</span></a><a href="https://github.com/codemoe440/cybersec-portfolio/tree/main/Homelab-Log-analysis/windows-security-logs">Technical documentation <span aria-hidden="true">↗</span></a><span class="pending">Demo <small>Demo link pending</small></span></div></section>
+        <a class="fallback-back" href="#projects">Back to projects ↑</a>
+      </article>
+      <article class="case-file" id="case-sentinel" aria-labelledby="title-sentinel">
+        <div class="case-head">
+          <span class="mono eyebrow">Response / Case study</span>
+          <h2 id="title-sentinel">Sentinel incident enrichment</h2>
+          <p class="case-intro">A Logic Apps playbook that uses IP risk context to update incident severity.</p>
+          <ul class="tags" aria-label="Tools"><li>Microsoft Sentinel</li><li>Azure Logic Apps</li><li>Azure RBAC</li></ul>
+        </div>
+        <figure class="exhibit"><span class="mono">Playbook flow</span><strong>Incident IPs → Risk check → Severity update</strong><figcaption>The update sits on the high-risk branch.</figcaption></figure>
+        <div class="case-grid">
+          <section><h3>Why I built it</h3><p>I wanted to understand how a SOAR playbook can reduce manual triage when an incident contains IP entities.</p></section>
+          <section><h3>Objective</h3><p>Test a conditional severity update driven by an IP risk assessment in a Sentinel lab.</p></section>
+          <section class="wide"><h3>What I did</h3><ul><li>Configured a playbook to retrieve IP entities from the incident and evaluate them individually.</li><li>Added a condition for high risk and connected the matching branch to an incident severity update.</li><li>Configured the resource-group permissions needed for Sentinel to run the playbook.</li></ul></section>
+          <section><h3>Skills developed</h3><p>SOAR design, entity handling, conditional logic and Azure role-based access control.</p></section>
+          <section><h3>Outcome</h3><p>I configured a workflow that uses a high-risk IP result to drive a severity update.</p></section>
+          <section class="wide"><h3>Real-world relevance</h3><p>Consistent enrichment can help a SOC prioritise alerts while keeping the conditions behind a severity change explicit.</p></section>
+        </div>
+        <section class="evidence"><h3>Evidence</h3><div class="evidence-links"><span class="pending">GitHub repository <small>Repository link pending</small></span><span class="pending">Screenshots <small>Screenshot link pending</small></span><span class="pending">Full write-up <small>Write-up link pending</small></span><span class="pending">Technical documentation <small>Documentation link pending</small></span><span class="pending">Demo <small>Demo link pending</small></span></div></section>
+        <a class="fallback-back" href="#projects">Back to projects ↑</a>
+      </article>
+      <article class="case-file" id="case-nessus" aria-labelledby="title-nessus">
+        <div class="case-head">
+          <span class="mono eyebrow">Infrastructure / Case study</span>
+          <h2 id="title-nessus">Vulnerability assessment with Nessus</h2>
+          <p class="case-intro">Reviewing lab findings and applying remediation to an SMB finding on a Windows host.</p>
+          <ul class="tags" aria-label="Tools"><li>Nessus</li><li>CVSS</li><li>Windows</li><li>SMB</li></ul>
+        </div>
+        
+        <div class="case-grid">
+          <section><h3>Why I built it</h3><p>I wanted practice turning scanner output into decisions a system owner could act on.</p></section>
+          <section><h3>Objective</h3><p>Review lab vulnerabilities, interpret severity and remediate an SMB-related Windows finding.</p></section>
+          <section class="wide"><h3>What I did</h3><ul><li>Scanned Windows lab systems with Nessus.</li><li>Reviewed the findings and used CVSS severity to inform prioritisation.</li><li>Applied remediation for an SMB-related finding on a Windows host.</li></ul></section>
+          <section><h3>Skills developed</h3><p>Vulnerability scanning, finding interpretation, prioritisation and remediation.</p></section>
+          <section><h3>Outcome</h3><p>I moved from scanner findings to a concrete remediation action on a lab host.</p></section>
+          <section class="wide"><h3>Real-world relevance</h3><p>Vulnerability management connects technical findings to practical changes. Severity ratings help prioritise work alongside the affected system’s role and exposure.</p></section>
+        </div>
+        <section class="evidence"><h3>Evidence</h3><div class="evidence-links"><span class="pending">GitHub repository <small>Repository link pending</small></span><span class="pending">Screenshots <small>Screenshot link pending</small></span><span class="pending">Full write-up <small>Write-up link pending</small></span><span class="pending">Technical documentation <small>Documentation link pending</small></span><span class="pending">Demo <small>Demo link pending</small></span></div></section>
+        <a class="fallback-back" href="#projects">Back to projects ↑</a>
+      </article>
+      <article class="case-file" id="case-packet-tracer" aria-labelledby="title-packet-tracer">
+        <div class="case-head">
+          <span class="mono eyebrow">Infrastructure / Case study</span>
+          <h2 id="title-packet-tracer">Network build and hardening</h2>
+          <p class="case-intro">A Packet Tracer network with IPv4 addressing, DHCP and secured device access.</p>
+          <ul class="tags" aria-label="Tools"><li>Cisco Packet Tracer</li><li>IPv4</li><li>DHCP</li><li>Cisco IOS</li></ul>
+        </div>
+        
+        <div class="case-grid">
+          <section><h3>Why I built it</h3><p>I wanted to practise the network fundamentals behind reliable access and troubleshooting.</p></section>
+          <section><h3>Objective</h3><p>Connect end-user devices, deliver IP configuration automatically, and apply baseline hardening to network equipment.</p></section>
+          <section class="wide"><h3>What I did</h3><ul><li>Configured routers, switches and the DHCP service in the simulation.</li><li>Used IPv4 addressing and subnetting to verify endpoint connectivity and troubleshoot configuration problems.</li><li>Applied hostname, password and device access hardening settings to the router and switches.</li></ul></section>
+          <section><h3>Skills developed</h3><p>Subnetting, routing and switching, DHCP configuration, and network troubleshooting.</p></section>
+          <section><h3>Outcome</h3><p>I built a working simulated network and applied baseline access protections.</p></section>
+          <section class="wide"><h3>Real-world relevance</h3><p>Understanding address assignment and switching helps an analyst tell infrastructure faults from security events and identify the devices involved.</p></section>
+        </div>
+        <section class="evidence"><h3>Evidence</h3><div class="evidence-links"><span class="pending">GitHub repository <small>Repository link pending</small></span><span class="pending">Screenshots <small>Screenshot link pending</small></span><span class="pending">Full write-up <small>Write-up link pending</small></span><span class="pending">Technical documentation <small>Documentation link pending</small></span><span class="pending">Demo <small>Demo link pending</small></span></div></section>
+        <a class="fallback-back" href="#projects">Back to projects ↑</a>
+      </article>
+    </div>
+
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="wrap editorial">
+        <div><p class="mono eyebrow">About</p><h2 id="about-title">How I work in the lab</h2></div>
+        <div class="editorial-copy">
+          <p>I’m most interested in the gap between something happening on a system and an analyst being able to explain it. I like tracing that path from the endpoint through the network and into a tool like Splunk.</p>
+          <p>I’m building on that work by practising alert triage and incident enrichment in Microsoft Sentinel. I document the setup and the evidence so I can revisit what I did and troubleshoot it when something changes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="learning" class="section" aria-labelledby="learning-title">
+      <div class="wrap">
+        <div class="section-heading"><p class="mono eyebrow">Practice</p><h2 id="learning-title">Practical learning</h2></div>
+        <div class="support-grid">
+          <article class="support-card">
+            <h3>TryHackMe</h3>
+            <p>Practised analysing Windows process activity, investigating possible data exfiltration and using endpoint evidence to build an incident timeline.</p>
+            <dl class="inline-facts"><dt>Rooms completed</dt><dd>Count pending</dd></dl>
+            <div class="evidence-links">
+              <span class="pending">TryHackMe profile <small>Profile link pending</small></span>
+              <span class="pending">Investigation write-up <small>Evidence link pending</small></span>
+            </div>
+          </article>
+          <article class="support-card">
+            <h3>Independent investigations</h3>
+            <p>Three documented Windows log analysis exercises cover failed authentication and PowerShell activity. Each starts with a controlled event and follows the record it produces.</p>
+            <div class="evidence-links">
+              <a href="#case-windows-auth" class="case-link">Failed logon analysis <span aria-hidden="true">↗</span></a>
+              <a href="#case-powershell" class="case-link">PowerShell case study <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="competitions" class="section compact-section" aria-labelledby="competitions-title">
+      <div class="wrap editorial">
+        <div><p class="mono eyebrow">Events</p><h2 id="competitions-title">Cybersecurity competitions</h2></div>
+        <p class="editorial-copy">Competition entries and results will be added when evidence is available.</p>
+      </div>
+    </section>
+
+    <section id="certifications" class="section" aria-labelledby="certifications-title">
+      <div class="wrap">
+        <div class="section-heading"><h2 id="certifications-title">Certifications</h2></div>
+        <div class="support-grid">
+          <article class="support-card">
+            <h3>Cisco Networking Essentials</h3>
+            <p>I completed this to strengthen my networking fundamentals. It covered IPv4 and IPv6, addressing and subnetting, switching, routing and connectivity troubleshooting.</p>
+            <div class="evidence-links"><span class="pending">Certificate <small>Verification link pending</small></span></div>
+          </article>
+          <article class="support-card">
+            <h3>Cyber Technician – Cybersecurity Essentials</h3>
+            <p>I completed this to build a foundation in defensive security. It covered security principles, common threats, risk and basic controls.</p>
+            <div class="evidence-links"><span class="pending">Certificate <small>Verification link pending</small></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="community" class="section compact-section" aria-labelledby="community-title">
+      <div class="wrap editorial">
+        <div><h2 id="community-title">Achievements &amp; contributions</h2></div>
+        <div class="editorial-copy">
+          <p><strong>Cyber Security Technician Bootcamp.</strong> I completed an eight-week programme in networking and cybersecurity, applying the coursework through network configuration and hardening exercises.</p>
+          <p><strong>Lab build notes.</strong> I documented my lab topology, setup and log investigation workflow so others can follow the design and see what I observed.</p>
+          <a href="https://github.com/codemoe440/cybersec-portfolio" class="text-link">Browse the lab notes <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="wrap contact-box">
+        <div><p class="mono eyebrow">Contact</p><h2 id="contact-title">Let’s talk security operations.</h2><p>Get in touch about a role or a project.</p></div>
+        <div class="contact-links">
+          <a href="mailto:ridwanoseni440@gmail.com"><span>Email</span><span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/ridwan-oseni-b6a49324b"><span>LinkedIn</span><span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/codemoe440"><span>GitHub</span><span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer"><span>Ridwan Oseni <span class="footer-divider">/</span> Cybersecurity portfolio</span><a href="#top">Back to top ↑</a></footer>
+  <dialog id="case-dialog" class="case-dialog">
+    <div class="dialog-bar"><button type="button" id="close-case">Close case study <span aria-hidden="true">×</span></button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
