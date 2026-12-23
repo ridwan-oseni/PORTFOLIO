@@ -205,3 +205,30 @@ body:has(.case-dialog[open]) { overflow: hidden; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Enterprise SOC build progress */
+.featured-project { border-color: #477c75; background: linear-gradient(145deg,#152b31,var(--surface) 65%); }
+.lab-metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:24px 0; }
+.lab-metrics div { border:1px solid var(--line); border-radius:10px; background:var(--panel); padding:16px; display:flex; flex-direction:column; }
+.lab-metrics strong { color:var(--accent); font-size:1.7rem; line-height:1.2; }
+.lab-metrics span { color:var(--muted); font-size:.85rem; }
+.lab-timeline { list-style:none; margin:16px 0 0; padding:0; border-left:1px solid #477c75; }
+.lab-timeline li { position:relative; padding:0 0 20px 20px; }
+.lab-timeline li:last-child { padding-bottom:0; }
+.lab-timeline li::before { content:""; position:absolute; left:-5px; top:8px; height:9px; width:9px; border-radius:50%; background:var(--accent); }
+.lab-timeline li.lab-next::before { background:var(--surface); border:1px solid var(--muted); }
+.lab-timeline strong,.lab-timeline span { display:block; }
+.lab-timeline span { color:var(--muted); }
+.lab-troubleshooting { display:grid; gap:12px; margin-top:14px; }
+.lab-troubleshooting div { border:1px solid var(--line); padding:16px; border-radius:8px; background:var(--panel); }
+.lab-troubleshooting h4 { margin:0 0 8px; color:var(--accent); font-size:1rem; }
+.lab-evidence-intro { color:var(--muted); margin:0 0 16px; }
+.lab-evidence-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:16px 0 24px; }
+.lab-evidence-item { border:1px solid var(--line); border-radius:10px; overflow:hidden; background:var(--panel); display:flex; flex-direction:column; }
+.lab-evidence-item:first-child { grid-column:1/-1; }
+.lab-evidence-item a { display:block; background:#0a111a; padding:6px; }
+.lab-evidence-item img { width:100%; height:auto; display:block; }
+.lab-evidence-item figcaption { padding:14px; }
+.lab-evidence-item figcaption strong,.lab-evidence-item figcaption span { display:block; }
+.lab-evidence-item figcaption span { color:var(--muted); font-size:.9rem; margin-top:6px; }
+@media(max-width:600px){.lab-evidence-grid{grid-template-columns:1fr}.lab-metrics{gap:6px}.lab-metrics div{padding:10px}.lab-metrics span{font-size:.75rem}}

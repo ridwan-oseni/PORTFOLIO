@@ -31,21 +31,21 @@
           <p class="hero-description">I build and investigate in a segmented cybersecurity lab. Explore how I collect telemetry, trace Windows events and test incident response workflows.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
-            <a class="button button-quiet" href="https://github.com/codemoe440">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="https://github.com/ridwan-oseni">GitHub <span aria-hidden="true">↗</span></a>
             <a class="button button-quiet" href="https://www.linkedin.com/in/ridwan-oseni-b6a49324b">LinkedIn <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <figure class="lab-panel">
           <div class="panel-head"><span class="mono"><span class="panel-light" aria-hidden="true"></span> LAB TOPOLOGY</span><span class="mono panel-label">SIMPLIFIED VIEW</span></div>
-          <div class="topology" aria-label="Lab overview showing pfSense, Windows endpoints, Security Onion and Splunk">
+          <div class="topology" aria-label="Current lab with pfSense, DC01, WS01 and planned Wazuh monitoring">
             <div class="topo-grid" aria-hidden="true"></div>
             <div class="circuit" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-            <div class="topo-node node-ad"><span class="node-icon" aria-hidden="true">⊞</span><span><b>Windows domain</b><small>Identity &amp; endpoints</small></span></div>
-            <div class="topo-node node-onion"><span class="node-icon" aria-hidden="true">◎</span><span><b>Security Onion</b><small>Network monitoring</small></span></div>
+            <div class="topo-node node-ad"><span class="node-icon" aria-hidden="true">⊞</span><span><b>DC01</b><small>AD DS · DNS</small></span></div>
+            <div class="topo-node node-onion"><span class="node-icon" aria-hidden="true">◎</span><span><b>WS01</b><small>Domain endpoint</small></span></div>
             <div class="topo-node node-gateway"><span class="node-icon" aria-hidden="true">◇</span><span><b>pfSense</b><small>Segmented lab</small></span></div>
-            <div class="topo-node node-splunk"><span class="node-icon" aria-hidden="true">▥</span><span><b>Splunk</b><small>Centralised logging</small></span></div>
+            <div class="topo-node node-splunk"><span class="node-icon" aria-hidden="true">▥</span><span><b>Wazuh</b><small>Planned SIEM</small></span></div>
           </div>
-          <figcaption class="panel-foot"><span class="mono">HOME LAB / ARCHITECTURE</span><a href="#case-homelab" class="case-link">View topology <span aria-hidden="true">↗</span></a></figcaption>
+          <figcaption class="panel-foot"><span class="mono">HOME LAB / ARCHITECTURE</span><a href="#case-enterprise-soc" class="case-link">View topology <span aria-hidden="true">↗</span></a></figcaption>
         </figure>
       </div>
     </section>
@@ -67,6 +67,13 @@
         </div>
         <p id="filter-status" class="sr-only" role="status"></p>
         <div class="project-grid">
+        <article class="project-card featured-project" data-category="infrastructure">
+          <div class="card-top"><span class="project-icon" aria-hidden="true">◇</span><span class="mono card-category">Infrastructure · In progress</span></div>
+          <h3><a href="#case-enterprise-soc" class="case-link">Enterprise SOC HomeLab</a></h3>
+          <p>Building a segmented enterprise environment from scratch, with a Windows domain, security auditing and a verified Windows 11 endpoint. Wazuh monitoring is the next phase.</p>
+          <ul class="tags" aria-label="Tools"><li>pfSense</li><li>VMware</li><li>Active Directory</li><li>GPO</li><li>PowerShell</li></ul>
+          <span class="card-action" aria-hidden="true">View progress &amp; evidence <span>↗</span></span>
+        </article>
         <article class="project-card" data-category="infrastructure">
           <div class="card-top"><span class="project-icon" aria-hidden="true">⑂</span><span class="mono card-category">Infrastructure</span></div>
           <h3><a href="#case-packet-tracer" class="case-link">Secure Business Network Deployment</a></h3>
@@ -135,6 +142,53 @@
     </section>
 
     <div class="wrap case-library">
+      <article class="case-file" id="case-enterprise-soc" aria-labelledby="title-enterprise-soc">
+        <div class="case-head">
+          <span class="mono eyebrow">Infrastructure / Ongoing project · 23 December 2026</span>
+          <h2 id="title-enterprise-soc">Enterprise SOC HomeLab</h2>
+          <p class="case-intro">A resource-conscious enterprise lab built from a clean slate to practise secure network design, Windows identity administration, troubleshooting and eventually SOC detection engineering.</p>
+          <ul class="tags" aria-label="Tools"><li>VMware Workstation</li><li>pfSense</li><li>Windows Server 2022</li><li>Windows 11</li><li>AD DS / DNS</li><li>PowerShell</li><li>Wazuh (planned)</li></ul>
+        </div>
+        <div class="lab-metrics" aria-label="Verified milestone summary">
+          <div><strong>4</strong><span>Internal network zones</span></div>
+          <div><strong>1</strong><span>Domain-joined endpoint</span></div>
+          <div><strong>7</strong><span>AD TCP ports verified</span></div>
+        </div>
+        <div class="case-grid">
+          <section class="wide"><h3>Objective and architecture</h3><p>Build a repeatable environment on a 16 GB laptop, keeping just one Windows client while retaining segmentation, directory services and an isolated SOC network. pfSense routes between management, servers, workstations and SOC, with a NAT-backed WAN. DC01 provides AD DS and DNS for the lab domain; WS01 is the Windows 11 endpoint.</p></section>
+          <section class="wide"><h3>Build milestones</h3>
+            <ol class="lab-timeline">
+              <li><strong>Network foundation</strong><span>Configured VMware virtual networks, pfSense interfaces, DHCP, IP and port aliases, and zone-specific firewall rules. Saved a configuration backup.</span></li>
+              <li><strong>Directory services</strong><span>Installed Windows Server 2022, promoted DC01 to a domain controller, validated DC advertising, and created a CyberLab OU structure and three role-based test users.</span></li>
+              <li><strong>Security auditing and time</strong><span>Configured a dedicated DC advanced audit GPO. Investigated missing effective audit settings, verified local event generation, restricted NTP access and synchronised DC01 to pfSense. Confirmed Group Membership auditing through GPO refresh.</span></li>
+              <li><strong>Windows endpoint onboarding</strong><span>Installed Windows 11 Enterprise Evaluation and VMware Tools, corrected workstation DNS, verified DC discovery and domain connectivity, joined WS01 to the domain, validated its secure channel and successfully signed in as a domain test user.</span></li>
+              <li class="lab-next"><strong>Next: endpoint visibility and SOC monitoring</strong><span>Verify OU placement, endpoint time and effective GPOs; configure Sysmon, deploy Wazuh, onboard agents, validate ingestion and build documented detections mapped to MITRE ATT&amp;CK.</span></li>
+            </ol>
+          </section>
+          <section class="wide"><h3>Troubleshooting and verification</h3>
+            <div class="lab-troubleshooting">
+              <div><h4>Advanced audit policy not taking effect</h4><p>Group Policy reported the audit GPO applied, but auditpol initially returned No Auditing. Checked the SYSVOL audit.csv, legacy-audit override and Group Policy event logs; direct auditpol configuration produced Security event 4624. After configuring time synchronisation, a GPO-only Group Membership setting applied successfully. The initial root cause remains unconfirmed; the full baseline still needs validation.</p></div>
+              <div><h4>NTP requests timing out</h4><p>Windows stripchart initially timed out. Allowed DC01 to reach pfSense on UDP 123 and confirmed successful time sampling, configured Windows Time to use the firewall, and observed the offset decrease from about 1.14 s to 0.51 s.</p></div>
+              <div><h4>Domain DNS and connectivity</h4><p>WS01 initially used the firewall for DNS. Direct queries to DC01 resolved the domain controller and LDAP service records; corrected workstation DNS to point at DC01 and verified normal lookup and DC discovery. The gateway did not answer ICMP, but AD TCP tests for 53, 88, 135, 389, 445, 464 and 3268 succeeded.</p></div>
+            </div>
+          </section>
+          <section><h3>Verified outcome</h3><p>Functional segmented routing for tested traffic; AD DS and DNS operational; domain membership and trust validated; domain test-user sign-in successful. Windows auditing is generating events. Full firewall isolation, the complete GPO baseline and SIEM ingestion are not yet verified.</p></section>
+          <section><h3>Skills developed</h3><p>Firewall rule design, network segmentation, Active Directory, DNS and Kerberos service discovery, Group Policy troubleshooting, NTP synchronisation, PowerShell diagnostics and evidence-based validation.</p></section>
+        </div>
+        <section class="evidence lab-evidence"><h3>Build evidence</h3><p class="lab-evidence-intro">Selected screenshots from the deployment and validation process. Exact network addresses and domain identifiers have been redacted for public sharing. Select an image to inspect it at full size.</p>
+          <div class="lab-evidence-grid">
+          <figure class="lab-evidence-item"><a href="lab-topology.png" target="_blank" rel="noopener"><img src="lab-topology.png" alt="Planned network topology" loading="lazy"></a><figcaption><strong>Planned network topology</strong><span>Public logical view of the isolated network zones; the SOC monitoring stage is still planned.</span></figcaption></figure>
+          <figure class="lab-evidence-item"><a href="lab-firewall.png" target="_blank" rel="noopener"><img src="lab-firewall.png" alt="pfSense server-zone firewall rules" loading="lazy"></a><figcaption><strong>pfSense server-zone firewall rules</strong><span>Segment-specific allow and deny rules; application access is controlled rather than opening entire networks.</span></figcaption></figure>
+          <figure class="lab-evidence-item"><a href="lab-ou.webp" target="_blank" rel="noopener"><img src="lab-ou.webp" alt="Active Directory organisational units" loading="lazy"></a><figcaption><strong>Active Directory organisational units</strong><span>CyberLab OUs for users, workstations, servers, security groups and administrative separation.</span></figcaption></figure>
+          <figure class="lab-evidence-item"><a href="lab-ntp.webp" target="_blank" rel="noopener"><img src="lab-ntp.webp" alt="Windows Time synchronisation verification" loading="lazy"></a><figcaption><strong>Windows Time synchronisation verification</strong><span>DC01 selects pfSense as its NTP source; the measured offset decreases after synchronisation.</span></figcaption></figure>
+          <figure class="lab-evidence-item"><a href="lab-audit.png" target="_blank" rel="noopener"><img src="lab-audit.png" alt="Group Policy audit verification" loading="lazy"></a><figcaption><strong>Group Policy audit verification</strong><span>After refreshing computer policy, the Group Membership audit subcategory reports Success.</span></figcaption></figure>
+          <figure class="lab-evidence-item"><a href="lab-dns.png" target="_blank" rel="noopener"><img src="lab-dns.png" alt="DNS discovery and TCP port verification" loading="lazy"></a><figcaption><strong>DNS discovery and TCP port verification</strong><span>Direct queries to the DC resolve its A and LDAP SRV records; key AD TCP connectivity tests pass.</span></figcaption></figure>
+          <figure class="lab-evidence-item"><a href="lab-domain.webp" target="_blank" rel="noopener"><img src="lab-domain.webp" alt="Windows 11 domain membership" loading="lazy"></a><figcaption><strong>Windows 11 domain membership</strong><span>WS01 reports PartOfDomain = True as a member of the lab domain.</span></figcaption></figure>
+          </div>
+          <div class="evidence-links"><a href="https://github.com/ridwan-oseni/Enterprise-SOC-HomeLab">Project repository <span aria-hidden="true">↗</span></a><a href="https://github.com/ridwan-oseni/Enterprise-SOC-HomeLab/blob/main/docs/08-active-directory-auditing-ntp.md">AD, audit and NTP build notes <span aria-hidden="true">↗</span></a></div>
+        </section>
+        <a class="fallback-back" href="#projects">Back to projects ↑</a>
+      </article>
       <article class="case-file" id="case-splunk" aria-labelledby="title-splunk">
         <div class="case-head">
           <span class="mono eyebrow">Detection / Case study</span>
